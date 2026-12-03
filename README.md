@@ -46,7 +46,7 @@ The main objective of StudentCare is to support students in their academic journ
 
 ## 👨‍💻 Developed By
 
-**Sahil Khan & Abhishek Kumar**
+** Abhishek Kumar**
 
 Student Project – StudentCare
 
